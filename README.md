@@ -297,5 +297,63 @@ Common SQL types:
     
 
 
+# Data Structures and Algorithms Priority List
+
+| **high priority** | **low priority** | **no priority** |
+| :--- | :--- | :--- |
+| hashmaps | combinatorics | dijkstra's algorithm |
+| recursion | topological sort | bellman-ford algorithm |
+| depth first search | two pointer | floyd-warshall algorithm |
+| breath first search | sliding window | union find |
+| linked lists | sorting algorithms | quick select |
+| binary trees | binary search | tries |
+| graphs | heaps | red-black trees |
+| dynamic programming | stack | AVL trees |
+| | queue | greedy algorithms |
+| | | Prim's algorithm |
+| | | Kruskal's algorithm |
+| | | bit manipulation |
+
+***
+
+## High Priority Topics
+* Hashmaps
+* Recursion
+* Depth First Search
+* Breadth First Search
+* Linked Lists
+* Binary Trees
+* Graphs
+* Dynamic Programming
+
+***
+
+## Low Priority Topics
+* Combinatorics
+* Topological Sort
+* Two Pointer
+* Sliding Window
+* Sorting Algorithms
+* Binary Search
+* Heaps
+* Stack
+* Queue
+
+***
+
+## No Priority Topics
+* Dijkstra's Algorithm
+* Bellman-Ford Algorithm
+* Floyd-Warshall Algorithm
+* Union Find
+* Quick Select
+* Tries
+* Red-Black Trees
+* AVL Trees
+* Greedy Algorithms
+* Prim's Algorithm
+* Kruskal's Algorithm
+* Bit Manipulation
+
 -----------
 Credit [@Habib Bhai](https://youtu.be/DEfGEarhL_A)
